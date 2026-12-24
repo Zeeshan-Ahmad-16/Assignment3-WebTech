@@ -1,0 +1,14 @@
+:root {
+  --canvas: #f5f4f0;
+  --card: #ffffff;
+  --border: #e5e3dc;
+  --side: #14242b;
+  --side-text: #a9bac2;
+  --accent: #0f766e;
+  --accent-hover: #115e59;
+  --muted: #5c6468;
+  --heading: #1b2428;
+  --danger: #b4233a;
+  --radius: 15px;
+  --font: "Inter", "Segoe UI", system-ui, sans-serif;
+}
